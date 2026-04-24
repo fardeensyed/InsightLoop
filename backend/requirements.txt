@@ -1,0 +1,26 @@
+# Web Framework
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+
+# Database
+sqlalchemy==2.0.30
+psycopg2-binary==2.9.9
+alembic==1.13.1
+
+# Authentication
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-multipart==0.0.9
+
+# Environment Variables
+python-dotenv==1.0.1
+pydantic-settings==2.2.1
+
+# ML / NLP (Week 3 — install these later)
+# vader-sentiment==3.3.2
+# transformers==4.40.1
+# torch==2.3.0
+# keybert==0.8.4
+# numpy==1.26.4
+# pandas==2.2.2
+# scikit-learn==1.4.2

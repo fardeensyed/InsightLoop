@@ -1,0 +1,32 @@
+# ── Python ──────────────────────────────
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/**/*.pyc
+backend/**/*.pyo
+backend/**/*.pyd
+*.pyc
+
+# ── Environment variables (NEVER upload) ──
+backend/.env
+.env
+
+# ── Node ────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ── OS files ────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ─────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.user
+
+# ── Logs ────────────────────────────────
+*.log
+npm-debug.log*
